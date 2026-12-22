@@ -1,0 +1,11 @@
+# File extensions
+*.o
+*.txt
+*.out
+
+# Folders
+build/
+
+# Executables
+main
+program
